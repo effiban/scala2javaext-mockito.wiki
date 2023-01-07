@@ -1,6 +1,6 @@
 **Scala2Java Extension for Mockito**
 
-[Compatibility](Compatibility)  
-[Supported Features](Supported_Features)  
-[Limitations](Limitations)  
+[Compatibility](https://github.com/effiban/scala2javaext-mockito/wiki/Compatibility)  
+[Supported Features](https://github.com/effiban/scala2javaext-mockito/wiki/Supported-Features)  
+[Limitations](https://github.com/effiban/scala2javaext-mockito/wiki/Limitations)  
 
