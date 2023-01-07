@@ -9,17 +9,29 @@ While this is done without any validation, it shouldn't hurt in any case and can
 
 ## Mocks, Spies and Captors
 
-The extension should translate process most of the language elements related to mocks, spies and captors.  
-This includes adding, modifying and removing elements as needed.  
-Some missing types can also beinferred automatically.
+The extension should correctly process most of the language elements related to mocks, spies and captors.  
 Examples:  
 
 | Scala | Java | Comment |
 | ----- | ---- | ------- |
-| `import org.mockito.MockitoSugar.mock` | `import org.mockito.Mockito.mock` ||
-| `class MyTest extends MockitoSugar` | `public class MyTest` ||
+| `import org.mockito.MockitoSugar.mock` | `import org.mockito.Mockito.mock;` ||
+| `class MyTest extends MockitoSugar {}` | `public class MyTest {}` ||
 | `val foo = mock[Foo]` | `@Mock`<br>`Foo foo;` | class member only |
 | `val foo = mock[Foo]` | `var foo = mock(Foo.class);` ||
+| `val foo = spy[Foo]` | `@Spy`<br>`Foo foo;` | class member only |
+| `val foo = spy(new Foo())` | `@Spy`<br>`Foo foo = new Foo();` | class member only |
 | `def createFooSpy() = spy[Foo]` | `Foo createFooSpy() { return spy(Foo.class); }` ||
 | `val fooCaptor = ArgCaptor[Foo]` | `@Captor`<br>`ArgumentCaptor<Foo> foo;` | class member only |
 | `val fooCaptor = ArgCaptor[Foo]` | `var fooCaptor = ArgumentCaptor.forClass(Foo.class);` | |
+
+## Argument Matchers
+
+The extension should correctly process most of the language elements related to the _common_ argument matchers (not all are supported).  
+Examples:  
+
+| Scala | Java | Comment |
+| ----- | ---- | ------- |
+| `import org.mockito.ArgumentMatchersSugar.any` | `import org.mockito.ArgumentMatchers.any;` ||
+| `when(a.b(eqTo(c))` | `when(a.b(eq(c)));` ||
+| `when(a.b(any[C]))` | `when(a.b(any(C.class)));` ||
+| `when(a.b(anyList[C]))` | `when(a.b(any(List<C>.class)));` | Due to a known issue with the core tool - the extra generics remain |
