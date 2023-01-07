@@ -4,8 +4,8 @@ When deployed, the extension will be automatically enabled for any source file w
 
 ## JUnit support
 
-Since mockito is commonly used together with [JUnit](https://junit.org/junit5/), the extension anticipates this and will automatically add the `@RunWith(MockitoJUnitRunner.class)` annotation which is commonly added to a JUnit test class.  
-It is not able to verify whether this annotation is really needed, but even if not it shouldn't hurt and can be easily removed.
+Since mockito is commonly used together with [JUnit](https://junit.org/junit5/), the extension anticipates this and will automatically add the `@RunWith(MockitoJUnitRunner.class)` annotation if the source file contains a `class`.    
+While this is done without any validation, it shouldn't hurt in any case and can be easily removed.
 
 ## Mocks, Spies and Captors
 
