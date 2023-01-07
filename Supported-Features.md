@@ -32,6 +32,6 @@ Examples:
 | Scala | Java | Comment |
 | ----- | ---- | ------- |
 | `import org.mockito.ArgumentMatchersSugar.any` | `import org.mockito.ArgumentMatchers.any;` ||
-| `when(a.b(eqTo(c))` | `when(a.b(eq(c)));` ||
-| `when(a.b(any[C]))` | `when(a.b(any(C.class)));` ||
-| `when(a.b(anyList[C]))` | `when(a.b(any(List<C>.class)));` | Due to a known issue with the core tool - the extra generics remain |
+| `when(a.b(eqTo(c))` | `when(a.b(eq(c)))` ||
+| `when(a.b(any[C]))` | `when(a.b(any(C.class)))` ||
+| `when(a.b(anyList[C]))` | `when(a.b(any(List<C>.class)))` | Due to a known issue with the core tool - the extra generics remain |
