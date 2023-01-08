@@ -1,7 +1,7 @@
 ## Overview
 This extension is compatible with the same Scala and Java versions as [Scala2Java](https://github.com/effiban/scala2java).  
 
-When [deploying an extension](https://github.com/effiban/scala2java/wiki/Extensions#deploying-an-extension), the extension version must be compatible with the **scala2java-core** version according to the compatibility matrix below, and with the following rules: 
+When deploying this extension (see [guide](https://github.com/effiban/scala2java/wiki/Extensions#deploying-an-extension)), the extension version must be compatible with the **scala2java-core** version according to the compatibility matrix below, and with the following rules: 
 - The major versions (first number) must match exactly
 - The minor version (second number) of the core tool must be greater than or equal to the expected one
 - The patch version (third number) does not matter (always compatible forwards and backwards).
