@@ -4,8 +4,9 @@ When deployed, the extension will be automatically enabled for any source file w
 
 ## JUnit support
 
-Since mockito is commonly used together with [JUnit](https://junit.org/junit5/), the extension anticipates this and will automatically add the `@ExtendWith(MockitoExtension.class)` annotation if the source file contains a `class`.    
-While this is done without any validation, it shouldn't hurt in any case and can be easily removed.
+Mockito is commonly used together with [JUnit](https://junit.org/junit5/), along with the custom library [mockito-junit-jupiter](https://mvnrepository.com/artifact/org.mockito/mockito-junit-jupiter).  
+The extension anticipates this and will automatically add the `@ExtendWith(MockitoExtension.class)` annotation if the source file contains a `class`.  
+While this is done without any validation, it has a minor impact and can be easily removed if unneeded.
 
 ## Mocks, Spies and Captors
 
