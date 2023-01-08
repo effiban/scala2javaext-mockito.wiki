@@ -11,9 +11,9 @@ The supported versions of [mockito-scala](https://github.com/mockito/mockito-sca
 
 ## Compatibility Matrix
 
-| Scala2Java Mockito Extension | Scala2Java Core | mockito-scala | mockito |  
-| ---------------------------- | --------------- | ------------- | ------- |
-| 1.0.0, 1.0.1                 | 4.0.0           | 1.17.5        | 4.3.1   |
+| Scala2Java Mockito Extension | Scala2Java Core | mockito-scala | mockito-core |  
+| ---------------------------- | --------------- | ------------- | ------------ |
+| 1.0.0, 1.0.1                 | 4.0.0           | 1.17.5        | 4.3.1        |
 
 
 
