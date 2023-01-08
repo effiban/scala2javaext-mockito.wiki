@@ -7,7 +7,7 @@ When [deploying an extension](https://github.com/effiban/scala2java/wiki/Extensi
 - The patch version (third number) does not matter (always compatible forwards and backwards).
 
 
-The supported versions of [mockito-scala](https://github.com/mockito/mockito-scala) and [mockito](https://github.com/mockito/mockito), are roughly according to the compatibility matrix below. It is likely that the extension will correctly translate most earlier versions, as well as any later version as long as there are no breaking changes to the features supported by the extension.
+The precisely-supported versions of [mockito-scala](https://github.com/mockito/mockito-scala) and [mockito-core](https://github.com/mockito/mockito) are given in the compatibility matrix below. However it is likely that the extension will correctly translate most earlier versions, as well as any later version as long as there are no breaking changes to the features supported by the extension.
 
 ## Compatibility Matrix
 
