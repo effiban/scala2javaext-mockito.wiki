@@ -1,19 +1,19 @@
 ## Overview
 This extension is compatible with the same Scala and Java versions as [Scala2Java](https://github.com/effiban/scala2java).  
 
-When deploying this extension (see [guide](https://github.com/effiban/scala2java/wiki/Extensions#deploying-an-extension)), the extension version must be compatible with the **scala2java-core** version according to the compatibility matrix below, and with the following rules: 
+When deploying this extension (see [guide](https://github.com/effiban/scala2java/wiki/Extensions#deploying-an-extension)), the SPI version (**scala2java-spi**) used by the extension must be compatible with the SPI version used by the core tool, with the following rules: 
 - The major versions (first number) must match exactly
-- The minor version (second number) of the core tool must be greater than or equal to the expected one
+- The minor version (second number) of the core SPI must be greater than or equal to the extension SPI
 - The patch version (third number) does not matter (always compatible forwards and backwards).
+See matrix below for the SPI version used by each extension version.  
 
-
-The matrix shows the precisely-supported versions of [mockito-scala](https://github.com/mockito/mockito-scala) and [mockito-core](https://github.com/mockito/mockito). However it is very likely that the extension will correctly translate most earlier versions, as well as any later version as long as there are no breaking changes to the features supported by the extension.
+The matrix also shows versions of [mockito-scala](https://github.com/mockito/mockito-scala) and [mockito-core](https://github.com/mockito/mockito). These are the precise versions tested with the extension - however it is very likely that most earlier versions will work as well. Later versions may also work as long as there are no breaking changes to the features supported by the extension.  
 
 ## Compatibility Matrix
 
-| Scala2Java Mockito Extension | Scala2Java Core | mockito-scala | mockito-core |  
-| ---------------------------- | --------------- | ------------- | ------------ |
-| 1.0.x                        | 4.0.x           | 1.17.5        | 4.3.1        |
+| scala2javaext-mockito       | scala2java-spi | mockito-scala | mockito-core |  
+| ----------------------------| ---------------| ------------- | ------------ |
+| 1.0.x                       | 4.0.x          | 1.17.5        | 4.3.1        |
 
 
 
