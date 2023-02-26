@@ -14,6 +14,7 @@ The matrix also shows versions of [mockito-scala](https://github.com/mockito/moc
 | scala2javaext-mockito       | scala2java-spi | mockito-scala | mockito-core |  
 | ----------------------------| ---------------| ------------- | ------------ |
 | 1.0.0, 1.0.1                | 4.0.0          | 1.17.5        | 4.3.1        |
+| 2.0.0                       | 6.3.0          | 1.17.5        | 4.3.1        |
 
 
 
