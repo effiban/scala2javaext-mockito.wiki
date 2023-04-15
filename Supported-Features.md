@@ -22,7 +22,7 @@ Examples:
 | `val foo = mock[Foo]` | `var foo = mock(Foo.class);` ||
 | `val foo = spy[Foo]` | `@Spy`<br>`Foo foo;` | class member only |
 | `val foo = spy(new Foo())` | `@Spy`<br>`Foo foo = new Foo();` | class member only |
-| `def createFooSpy() = spy[Foo]` | `Foo createFooSpy() { return spy(Foo.class); }` ||
+| `def createFooSpy() = spy[Foo](aFoo)` | `Foo createFooSpy() { return spy(aFoo); }` ||
 | `val fooCaptor = ArgCaptor[Foo]` | `@Captor`<br>`ArgumentCaptor<Foo> foo;` | class member only |
 | `val fooCaptor = ArgCaptor[Foo]` | `var fooCaptor = ArgumentCaptor.forClass(Foo.class);` | |
 
