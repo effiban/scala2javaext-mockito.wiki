@@ -20,7 +20,6 @@ Examples:
 | `class MyTest extends MockitoSugar {}` | `public class MyTest {}` ||
 | `val foo = mock[Foo]` | `@Mock`<br>`Foo foo;` | class member only |
 | `val foo = mock[Foo]` | `var foo = mock(Foo.class);` ||
-| `val foo = spy[Foo]` | `@Spy`<br>`Foo foo;` | class member only |
 | `val foo = spy(new Foo())` | `@Spy`<br>`Foo foo = new Foo();` | class member only |
 | `def createFooSpy() = spy[Foo](aFoo)` | `Foo createFooSpy() { return spy(aFoo); }` ||
 | `val fooCaptor = ArgCaptor[Foo]` | `@Captor`<br>`ArgumentCaptor<Foo> foo;` | class member only |
