@@ -3,7 +3,7 @@ This extension is compatible with the same Scala and Java versions as [Scala2Jav
 
 When deploying this extension (see [guide](https://github.com/effiban/scala2java/wiki/Extensions#deploying-an-extension)), the SPI version (**scala2java-spi**) used by the extension must be compatible with the SPI version used by the core tool running with it, according to the following rules: 
 - The major versions (first number) must match exactly
-- The minor version (second number) of the core SPI must be greater than or equal to the extension SPI
+- The minor version (second number) of the SPI must be greater than or equal to that of the extension
 - The patch version (third number) does not matter (always compatible forwards and backwards).  
 See matrix below for the SPI version used by each extension version.  
 
